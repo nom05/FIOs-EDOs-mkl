@@ -2,12 +2,10 @@
 A Program to Calculate Electron Transport and Electric Response Properties from Electron Deformation Orbitals
 
 ## Authors
-  - Nicolás Otero Martínez  -         nom05 (at) uvigo.es - University of Vigo
-  - Marcos Mandado Alonso   -       mandado (at) uvigo.es - University of Vigo
-
-## Collaborators
-  - Nicolás Ramos Berdullas - nicolas.ramos (at) uvigo.es - University of Vigo
-  - Sara Gil Guerrero       -           sgg (at) uvigo.es - University of Vigo
+  - Nicolás Otero Martíne   (40 %) -         nom05 (at) uvigo.es - University of Vigo
+  - Marcos Mandado Alonso   (40 %) -       mandado (at) uvigo.es - University of Vigo
+  - Nicolás Ramos Berdullas (10 %) - nicolas.ramos (at) uvigo.es - University of Vigo
+  - Sara Gil Guerrero       (10 %) -           sgg (at) uvigo.es - University of Vigo
 
 ## How to use it
 Legend for opts.:
